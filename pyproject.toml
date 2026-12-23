@@ -1,0 +1,12 @@
+[project]
+name = "iam-ops-copilot"
+version = "0.1.0"
+description = "AI-assisted IAM operations: anomaly detection, event correlation, RAG triage, ITSM hand-off"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=0.80"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["iam_copilot"]
